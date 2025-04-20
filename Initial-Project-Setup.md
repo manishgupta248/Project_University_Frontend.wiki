@@ -53,3 +53,26 @@ frontend/
        >> npm run dev
 ```
 Open http://localhost:3000 in your browser to see the default Next.js welcome page.
+
+## Step 2: Configure Environment Variables
+
+- Create a .env.local file in the frontend root directory: This file will store environment variables for local development. Next.js uses the NEXT_PUBLIC_ prefix for variables exposed to the browser.
+
+```bash
+       >> echo > .env.local
+```
+
+- Update .env.local file
+
+## Step-3 Install and Configure Flowbite
+
+- Run CLI in project root
+```bash
+       >> npx flowbite-react@latest init
+```
+- This will automatically:
+
+  - Install Flowbite React and its dependencies
+  - Configure Tailwind CSS to include Flowbite React plugin
+  - Set up necessary configurations
+
