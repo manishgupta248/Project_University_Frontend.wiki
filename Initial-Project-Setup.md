@@ -9,7 +9,7 @@
 ```
 
 - Select Options in setup
-- - √ Would you like to use TypeScript? ... No 
+ √ Would you like to use TypeScript? ... No 
 - - √ Would you like to use ESLint? ...  Yes
 - - √ Would you like to use Tailwind CSS? ... No / Yes
 - - √ Would you like your code inside a `src/` directory? ...  Yes
