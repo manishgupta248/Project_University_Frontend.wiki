@@ -1,5 +1,7 @@
 # Install and Setup NextJS APP 'frontend'
 
+Below is a step-by-step guide for setting up the Next.js frontend app named frontend for Django-NextJS Boilerplate project. The setup uses the latest version of npx create-next-app with the requested configuration and installs additional dependencies (axios, zustand, react-hook-form, react-hot-toast, and flowbite-react).
+
 ## Step 1: Set Up the Next.js Project: 
 
 - in the terminal run following command to setup NextJs app frontend
@@ -26,9 +28,22 @@ This generates a Next.js project in the frontend directory with the specified co
 - Install additional dependencies:
 ```bash
        >> npm install zustand axios react-hot-toast react-hook-form
+       >> npx flowbite-react@latest init
 ```
+- Summary of Installed Dependencies
+   - **Next.js:** Latest version with App Router, ESLint, and src/ directory.
+   - **Tailwind CSS:** Version 4 or above, configured via postcss.config.js.
+   - **Axios:** For HTTP requests to the Django backend.
+   - **Zustand:** For state management.
+   - **react-hook-form:** For form handling.
+   - **react-hot-toast:** For toast notifications.
+   - **flowbite-react:** For UI components, initialized with npx flowbite-react@latest init.
 
 - Verify the project structure:
+    - src/ directory contains app/ (for App Router), components/, etc.
+    - postcss.config.js exists with Tailwind CSS configuration.
+    - package.json includes the installed dependencies (axios, zustand, react-hook-form, react-hot-toast, flowbite-react, tailwindcss, etc.).
+
 ```text
 frontend/
 ├── src/
@@ -54,6 +69,28 @@ frontend/
 ```
 Open http://localhost:3000 in your browser to see the default Next.js welcome page.
 
+## Basic Cleanup (Optional but Recommended)
+
+- Clear default content:
+ - Edit src/app/page.js to remove the default Next.js boilerplate content (e.g., replace with a simple <h1>Frontend</h1>).
+  - Remove unused files like src/app/globals.css (or keep minimal Tailwind imports).
+
+- Test Tailwind and Flowbite:
+  - Add a Flowbite component (e.g., a button) to src/app/page.js to verify integration:
+```jsx
+import { Button } from 'flowbite-react';
+
+export default function Home() {
+  return (
+    <div>
+      <h1>Frontend</h1>
+      <Button>Click me</Button>
+    </div>
+  );
+}
+```
+Confirm the button renders with Tailwind styles.
+
 ## Step 2: Configure Environment Variables
 
 - Create a .env.local file in the frontend root directory: This file will store environment variables for local development. Next.js uses the NEXT_PUBLIC_ prefix for variables exposed to the browser.
@@ -64,15 +101,5 @@ Open http://localhost:3000 in your browser to see the default Next.js welcome pa
 
 - Update .env.local file
 
-## Step-3 Install and Configure Flowbite
 
-- Run CLI in project root
-```bash
-       >> npx flowbite-react@latest init
-```
-- This will automatically:
-
-  - Install Flowbite React and its dependencies
-  - Configure Tailwind CSS to include Flowbite React plugin
-  - Set up necessary configurations
 
