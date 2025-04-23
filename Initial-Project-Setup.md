@@ -73,7 +73,10 @@ Open http://localhost:3000 in your browser to see the default Next.js welcome pa
 ## Basic Cleanup (Optional but Recommended)
 
 - Clear default content:
- - Edit src/app/page.js to remove the default Next.js boilerplate content (e.g., replace with a simple <h1>Frontend</h1>).
+ - Edit src/app/page.js to remove the default Next.js boilerplate content e.g., replace with a simple 
+```text
+<h1>Frontend</h1>.
+```
   - Remove unused files like src/app/globals.css (or keep minimal Tailwind imports).
 
 - Test Tailwind and Flowbite and environmental variables:
