@@ -28,6 +28,7 @@ This generates a Next.js project in the frontend directory with the specified co
 - Install additional dependencies:
 ```bash
        >> npm install zustand axios react-hot-toast react-hook-form
+       >> npm install flowbite-react
        >> npx flowbite-react@latest init
 ```
 - Summary of Installed Dependencies
@@ -75,7 +76,7 @@ Open http://localhost:3000 in your browser to see the default Next.js welcome pa
  - Edit src/app/page.js to remove the default Next.js boilerplate content (e.g., replace with a simple <h1>Frontend</h1>).
   - Remove unused files like src/app/globals.css (or keep minimal Tailwind imports).
 
-- Test Tailwind and Flowbite:
+- Test Tailwind and Flowbite and environmental variables:
   - Add a Flowbite component (e.g., a button) to src/app/page.js to verify integration:
 ```jsx
 import { Button } from 'flowbite-react';
@@ -85,6 +86,9 @@ export default function Home() {
     <div>
       <h1>Frontend</h1>
       <Button>Click me</Button>
+      <h1>Environment Variables</h1>
+      <p>API Base URL: {process.env.NEXT_PUBLIC_API_BASE_URL}</p>
+      <p>Login Endpoint: {process.env.NEXT_PUBLIC_AUTH_LOGIN_ENDPOINT}</p>
     </div>
   );
 }
